@@ -1,8 +1,12 @@
 
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui"{
+themes: nord --default, aqua --prefersdark;
+}
 @import "@fontsource-variable/orbitron";
-
+@theme {
+  --font-sans: "orbitron", sans-serif;
+}
 :root {
-  font-family: 'orbitron', sans-serif;
+  font-family: 'Orbitron Variable', sans-;
 }

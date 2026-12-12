@@ -1,81 +1,94 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-yoan_visinand</title>
-  </head>
 
-  <body>
-    <script type="module" src="/src/main.js"></script>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acceuil</title>
+</head>
 
-    <header>
-      <div class="navbar bg-base-100 shadow-sm">
-        <div class="navbar-start">
-          <div class="dropdown">
-            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-              <svg
-                aria-label="Menu"
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-5 w-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M4 6h16M4 12h8m-8 6h16"
-                />
-              </svg>
-            </div>
-            <ul
-              tabindex="-1"
-              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
-            >
-              <li><a href="./index.html">Accueil</a></li>
-              <li><a href="./jeu.html">Le jeu</a></li>
-              <li><a href="./contact.html">Contact</a></li>
-            </ul>
+<body>
+  <script type="module" src="/src/main.js"></script>
+
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+            </svg>
           </div>
-          <a href="./index.html" class="btn btn-ghost text-xl">daisyUI</a>
-        </div>
-
-        <div class="navbar-center hidden lg:flex">
-          <ul class="menu menu-horizontal px-1">
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li><a href="./index.html">Accueil</a></li>
             <li><a href="./jeu.html">Le jeu</a></li>
             <li><a href="./contact.html">Contact</a></li>
           </ul>
         </div>
+        <img class="w-40" src="./src/image/logo-cobaye31.svg" alt="" />
+      </div>
 
-        <div class="navbar-end">
-          <input
-            type="checkbox"
-            value="synthwave"
-            class="toggle theme-controller"
-          />
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="navbar-end">
+        <input type="checkbox" value="aqua" class="toggle theme-controller" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero min-h-screen" style=" background-image: url(./src/image/hero-scene3D.jpg);">
+      <div class="hero-overlay"></div>
+      <div class="hero-content text-neutral-content text-center">
+        <div class="max-w-md">
+          <h1 class="mb-5 text-4xl font-bold">Cobaye 31: Le jeux d'évasion et d'action futuristique!</h1>
+          <p class="mb-5 text-xl">Votre évasion du laboratoire sous-terrain Atlas commence maintenant...</p>
+          <a href="https://yoxxerx.itch.io/cobaye-31" target="_blank" class="btn btn-primary">Sauter dans l'action!</a>
         </div>
       </div>
-    </header>
+    </div>
 
-    <main>acceuil</main>
+    <section id="lancement" class="p-20 m-5 text-center">
+      <h2 id="lancement-titre" class="text-4xl font-bold">Lancement</h2>
 
-    <footer>
-      <footer
-        class="footer footer-horizontal footer-center bg-primary text-primary-content p-10"
-      >
-        <aside>
-          <p class="font-bold">
-            Projet étudiant réalisé par Yoan Visinand.
-            <br />
-            Techniques d'intégration multimédia, Collège Montmorency.
-          </p>
-          <p>Non affilié aux titulaires des droits.</p>
-        </aside>
-      </footer>
+      <div id="lancement-cartes" class="grid grid-cols-1 md:grid-cols-2 gap-6 m-8">
+        
+        <div id="carte-sortie" class="card border border-base-900 p-6 items-center">
+          <h3 class="text-2xl font-bold">Date de sortie</h3>
+          <p class="text-3xl font-bold text-primary m-4">Decembre 2026</p>
+        </div>
+
+        <div id="carte-plateformes" class="card border border-base-900 p-6 items-center">
+          <h3 class="text-2xl font-bold">Plateformes</h3>
+          <div class="font-bold flex justify-center gap-3 m-4">
+            <span class="badge badge-lg badge-primary p-4">Windows</span>
+            <span class="badge badge-lg badge-primary p-4">Itch.io</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <footer class="footer footer-horizontal footer-center bg-primary text-primary-content p-10">
+      <aside>
+        <p class="font-bold">
+          Projet étudiant réalisé par Yoan Visinand.
+          <br />
+          Techniques d'intégration multimédia, Collège Montmorency.
+        </p>
+        <p>Non affilié aux titulaires des droits.</p>
+      </aside>
     </footer>
-  </body>
+  </footer>
+</body>
+
 </html>
