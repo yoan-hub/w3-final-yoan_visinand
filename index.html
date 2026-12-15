@@ -11,8 +11,8 @@
 <body>
   <script type="module" src="/src/main.js"></script>
 
-  <header>
-    <div class="navbar bg-base-100 shadow-sm">
+    <header>
+    <div class="navbar text-neutral-content bg-neutral shadow-md shadow-neutral">
       <div class="navbar-start">
         <div class="dropdown">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -22,24 +22,24 @@
             </svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html">Accueil</a></li>
-            <li><a href="./jeu.html">Le jeu</a></li>
-            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./index.html">Accueil <div class="icon-house"></div></a></li>
+            <li><a href="./jeu.html">Le jeu <div class="icon-gamepad-2"></div></a></li>
+            <li><a href="./contact.html">Contact <div class="icon-contact"></div></a></li>
           </ul>
         </div>
-        <img class="w-40" src="./src/image/logo-cobaye31.svg" alt="" />
+        <img class="w-40" src="./src/image/logo-cobaye31.svg" alt="">
       </div>
 
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">Accueil</a></li>
-          <li><a href="./jeu.html">Le jeu</a></li>
-          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./index.html"><div class="icon-house"></div>Accueil </a></li>
+          <li><a href="./jeu.html"><div class="icon-gamepad-2"></div>Le jeu</a></li>
+          <li><a href="./contact.html"><div class="icon-contact"></div>Contact</a></li>
         </ul>
       </div>
 
       <div class="navbar-end">
-        <input type="checkbox" value="aqua" class="toggle theme-controller" />
+        <input id="theme" type="checkbox" value="aqua" class="toggle theme-controller" />
       </div>
     </div>
   </header>
@@ -48,7 +48,7 @@
     <div class="hero min-h-screen" style=" background-image: url(./src/image/hero-scene3D.jpg);">
       <div class="hero-overlay"></div>
       <div class="hero-content text-neutral-content text-center">
-        <div class="max-w-md">
+        <div class="max-w-10xl">
           <h1 class="mb-5 text-4xl font-bold">Cobaye 31: Le jeux d'évasion et d'action futuristique!</h1>
           <p class="mb-5 text-xl">Votre évasion du laboratoire sous-terrain Atlas commence maintenant...</p>
           <a href="https://yoxxerx.itch.io/cobaye-31" target="_blank" class="btn btn-primary">Sauter dans l'action!</a>
@@ -56,8 +56,8 @@
       </div>
     </div>
 
-    <section id="lancement" class="p-20 m-5 text-center">
-      <h2 id="lancement-titre" class="text-4xl font-bold">Lancement</h2>
+    <section id="lancement" class="p-10 m-5 text-center">
+      <h2 id="lancement-titre" class="text-4xl font-bold pb-10">Lancement</h2>
 
       <div id="lancement-cartes" class="grid grid-cols-1 md:grid-cols-2 gap-6 m-8">
         

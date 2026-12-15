@@ -3,6 +3,7 @@
 @plugin "daisyui"{
 themes: nord --default, aqua --prefersdark;
 }
+@import "lucide-static/font/lucide.css";
 @import "@fontsource-variable/orbitron";
 @theme {
   --font-sans: "orbitron", sans-serif;

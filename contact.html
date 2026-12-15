@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="UTF-8" />
@@ -8,11 +8,11 @@
   <title>Contact</title>
 </head>
 
-<body>
+<body class="min-h-screen flex flex-col">
   <div id="app"></div>
   <script type="module" src="/src/main.js"></script>
   <header>
-    <div class="navbar bg-base-100 shadow-sm">
+    <div class="navbar text-neutral-content bg-neutral shadow-md shadow-neutral">
       <div class="navbar-start">
         <div class="dropdown">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -22,9 +22,9 @@
             </svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html">Accueil</a></li>
-            <li><a href="./jeu.html">Le jeu</a></li>
-            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./index.html">Accueil <div class="icon-house"></div></a></li>
+            <li><a href="./jeu.html">Le jeu <div class="icon-gamepad-2"></div></a></li>
+            <li><a href="./contact.html">Contact <div class="icon-contact"></div></a></li>
           </ul>
         </div>
         <img class="w-40" src="./src/image/logo-cobaye31.svg" alt="">
@@ -32,20 +32,22 @@
 
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">Accueil</a></li>
-          <li><a href="./jeu.html">Le jeu</a></li>
-          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./index.html"><div class="icon-house"></div>Accueil </a></li>
+          <li><a href="./jeu.html"><div class="icon-gamepad-2"></div>Le jeu</a></li>
+          <li><a href="./contact.html"><div class="icon-contact"></div>Contact</a></li>
         </ul>
       </div>
 
       <div class="navbar-end">
-        <input type="checkbox" value="aqua" class="toggle theme-controller" />
+        <input id="theme" type="checkbox" value="aqua" class="toggle theme-controller" />
       </div>
     </div>
   </header>
 
-  <main class="flex justify-center p-20">
-    <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl w-full border border-base-900 p-6">
+  <main class="grow flex flex-col items-center p-20">
+    <h2 id="contact-titre" class="text-3xl font-bold text-pri text-center text-primary m-6 p-20">Nous contacter</h2>
+
+    <form id="formulaire-contact" class="flex flex-col gap-4 max-w-2xl w-full border border-base-900 p-6">
 
       <label class="floating-label">
         <span>Courriel</span>
