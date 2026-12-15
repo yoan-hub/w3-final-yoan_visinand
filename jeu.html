@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 
 <head>
   <meta charset="UTF-8" />
@@ -23,7 +23,7 @@
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li><a href="./index.html">Accueil <div class="icon-house"></div></a></li>
-            <li><a href="./jeu.html">Le jeu <div class="icon-gamepad-2"></div></a></li>
+            <li><a href="./jeu.html" class="bg-primary text-primary-content font-bold">Le jeu <div class="icon-gamepad-2"></div></a></li>
             <li><a href="./contact.html">Contact <div class="icon-contact"></div></a></li>
           </ul>
         </div>
@@ -33,7 +33,7 @@
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
           <li><a href="./index.html"><div class="icon-house"></div>Accueil </a></li>
-          <li><a href="./jeu.html"><div class="icon-gamepad-2"></div>Le jeu</a></li>
+          <li><a href="./jeu.html" class="bg-primary text-primary-content"><div class="icon-gamepad-2"></div>Le jeu</a></li>
           <li><a href="./contact.html"><div class="icon-contact"></div>Contact</a></li>
         </ul>
       </div>
@@ -50,7 +50,7 @@
     <section id="concept" class="bg-base-300 p-20">
       <div id="concept-titre" class="text-4xl font-bold text-primary">Concept et univers</div>
       <div class="p-10 max-w-7xl mx-auto text-center">
-        <h2 id="histoire-titre" class="text-3xl font-bold m-6">Histoire</h2>
+        <h2 id="histoire-titre" class="text-3xl font-bold m-6">Histoire <span class="icon-flask-conical"></span></h2>
         <img src="./src/image/placeholder-concept.png" alt="" class="w-full h-96 object-cover rounded-box my-4" />
         <div class="flex flex-col gap-4 text-lg">
           <p>Vous êtes emprisonné dans le laboratoire sous-terrain Atlas. Vous ne savez pas s'il y reste d'autre humains
@@ -65,20 +65,20 @@
 
 
     <section id="parcours" class="p-20">
-      <h2 id="parcours-titre" class="text-3xl font-bold text-center m-10">Parcours du joueur</h2>
+      <h2 id="parcours-titre" class="text-3xl font-bold text-center m-10">Parcours du joueur <span class="icon-person-running"></span></h2>
       <div id="parcours-cartes" class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-7xl mx-auto text-center">
-        <div id="carte-salle1" class="bg-neutral text-primary-content border border-base-900 rounded-box p-5 shadow-lg shadow-neutral">
+        <div id="carte-salle1" class="bg-neutral text-primary-content rounded-box p-5 shadow-lg shadow-neutral">
           <img src="./src/image/salle1.png" alt="" class="w-full h-50 object-cover rounded-box" />
           <h3 class="text-2xl font-bold text-neutral-content m-2">1. Votre cellule</h3>
-          <p class="text-xl text-neutral-content">Introduction aux mécaniques de ramassage et de cachette.</p>
+          <p class="text-xl text-neutral-content">Introduction aux mécaniques de ramassage et de cachette.</p>  
         </div>
-        <div id="carte-salle2" class="bg-neutral text-primary-content border border-base-900 rounded-box p-5 shadow-lg shadow-neutral">
+        <div id="carte-salle2" class="bg-neutral text-primary-content  rounded-box p-5 shadow-lg shadow-neutral">
           <img src="./src/image/salle2.png" alt="" class="w-full h-50 object-cover rounded-box" />
           <h3 class="text-2xl font-bold text-neutral-content m-2">2. La salle des serveurs</h3>
           <p class="text-xl text-neutral-content">Introduction à un nombre plus élevé de gardes et
             environements plus vaste.</p>
         </div>
-        <div id="carte-salle3" class="bg-neutral text-primary-content border border-base-900 rounded-box p-5 shadow-lg shadow-neutral">
+        <div id="carte-salle3" class="bg-neutral text-primary-content rounded-box p-5 shadow-lg shadow-neutral">
           <img src="./src/image/salle3.png" alt="" class="w-full h-50 object-cover rounded-box" />
           <h3 class="text-2xl font-bold text-neutral-content m-2">3. Le couloir principal</h3>
           <p class="text-xl text-neutral-content">Introduction d'un sprint linéaire, pour échapper à l'explosion du
@@ -87,18 +87,22 @@
       </div>
     </section>
 
-
-    <section id="controles" class="bg-base-300 pt-10 pb-20 ">
+<section id="controles" class="bg-base-300 pt-10 pb-20 ">
       <div class="max-w-7xl mx-auto text-center">
         <h2 id="controles-titre" class="text-3xl text-neut font-bold m-10">Contrôles <span class="icon-gamepad-directional"></span></h2>
         <div id="controles-liste" class="flex flex-col items-center gap-6">
           <div>
             <h3 class="text-xl font-bold m-2 pb-5">Déplacements</h3>
-            <span class="badge badge-primary badge-lg shadow-md shadow-primary">WASD</span>
+            <div class="flex justify-center gap-2">
+              <kbd class="kbd kbd-lg">W</kbd>
+              <kbd class="kbd kbd-lg">A</kbd>
+              <kbd class="kbd kbd-lg">S</kbd>
+              <kbd class="kbd kbd-lg">D</kbd>
+            </div>
           </div>
           <div>
             <h3 class="text-xl font-bold m-2 pt-10 pb-5">Interagir</h3>
-            <span class="badge badge-primary badge-lg shadow-md shadow-primary">E</span>
+            <kbd class="kbd kbd-lg">E</kbd>
           </div>
         </div>
       </div>

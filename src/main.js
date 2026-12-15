@@ -7,15 +7,15 @@ import "./contact.js"
 
 const interrupteur = document.querySelector("#theme")
  
-if (localStorage.getItem('theme') === 'luxury') {
+if (localStorage.getItem('theme') === 'nord') {
   interrupteur.checked = true
 }
  
 interrupteur.addEventListener("change", () => {
   if (interrupteur.checked) {
-    localStorage.setItem('theme', 'luxury')
+    localStorage.setItem('theme', 'nord')
   } else {
-    localStorage.setItem('theme', 'bumblebee')
+    localStorage.setItem('theme', 'aqua')
   }
 })
  
