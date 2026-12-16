@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/src/image/logo-icon-c31.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jeu</title>
 </head>
@@ -22,8 +22,10 @@
             </svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html">Accueil <div class="icon-house"></div></a></li>
-            <li><a href="./jeu.html" class="bg-primary text-primary-content font-bold">Le jeu <div class="icon-gamepad-2"></div></a></li>
+            <li><a href="./index.html">Accueil <div class="icon-house"></div>
+              </a></li>
+            <li><a href="./jeu.html" class="bg-primary text-primary-content">Le jeu <div class="icon-gamepad-2"></div>
+                </a></li>
             <li><a href="./contact.html">Contact <div class="icon-contact"></div></a></li>
           </ul>
         </div>
@@ -32,18 +34,41 @@
 
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html"><div class="icon-house"></div>Accueil </a></li>
-          <li><a href="./jeu.html" class="bg-primary text-primary-content"><div class="icon-gamepad-2"></div>Le jeu</a></li>
-          <li><a href="./contact.html"><div class="icon-contact"></div>Contact</a></li>
+          <li><a href="./index.html">
+              <div class="icon-house"></div>Accueil
+            </a></li>
+          <li><a href="./jeu.html" class="bg-primary text-primary-content">
+              <div class="icon-gamepad-2"></div>Le jeu
+            </a></li>
+          <li><a href="./contact.html">
+              <div class="icon-contact"></div>Contact
+            </a></li>
         </ul>
       </div>
 
-      <div class="navbar-end">
+      <div class="navbar-end gap-6">
+        <label class="swap">
+          <!-- this hidden checkbox controls the state -->
+          <input id="toggle-musique" type="checkbox" />
+
+          <!-- volume on icon -->
+          <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+            viewBox="0 0 24 24">
+            <path
+              d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
+          </svg>
+
+          <!-- volume off icon -->
+          <svg class="swap-off fill-current" xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+            viewBox="0 0 24 24">
+            <path
+              d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+          </svg>
+        </label>
         <input id="theme" type="checkbox" value="aqua" class="toggle theme-controller" />
       </div>
     </div>
   </header>
-
   <main class="text-center">
 
 
@@ -51,26 +76,27 @@
       <div id="concept-titre" class="text-4xl font-bold text-primary">Concept et univers</div>
       <div class="p-10 max-w-7xl mx-auto text-center">
         <h2 id="histoire-titre" class="text-3xl font-bold m-6">Histoire <span class="icon-flask-conical"></span></h2>
-        <img src="./src/image/placeholder-concept.png" alt="" class="w-full h-96 object-cover rounded-box my-4" />
-        <div class="flex flex-col gap-4 text-lg">
-          <p>Vous êtes emprisonné dans le laboratoire sous-terrain Atlas. Vous ne savez pas s'il y reste d'autre humains
-            en vie,
-            ni ce qui se trouve à l'extérieur. Après avoir vécu caché toute votre vie, vous désirer le découvrir.
-            <br />Dans ce jeu vous incarner <span class="font-bold">Cobaye 31</span> etes machines seront près
-            à tout pour vous arrêter... 
-          </p>
-        </div>
+        <video id="videoC31" src="./src/video/video=c31.mp4" autoplay loop muted playsinline
+          class="w-full h-full object-cover rounded-box pb-10"></video>
+        <p class="text-xl">Vous êtes emprisonné dans le laboratoire sous-terrain Atlas. Vous ne savez pas s'il y reste d'autre humains
+          en vie,
+          ni ce qui se trouve à l'extérieur. Après avoir vécu caché toute votre vie, vous désirer le découvrir.
+          <br />Dans ce jeu vous incarner <span class="font-bold">Cobaye 31</span> etes machines seront près
+          à tout pour vous arrêter...
+        </p>
+      </div>
       </div>
     </section>
 
 
     <section id="parcours" class="p-20">
-      <h2 id="parcours-titre" class="text-3xl font-bold text-center m-10">Parcours du joueur <span class="icon-person-running"></span></h2>
+      <h2 id="parcours-titre" class="text-3xl font-bold text-center m-10">Parcours du joueur <span
+          class="icon-person-running"></span></h2>
       <div id="parcours-cartes" class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-7xl mx-auto text-center">
         <div id="carte-salle1" class="bg-neutral text-primary-content rounded-box p-5 shadow-lg shadow-neutral">
           <img src="./src/image/salle1.png" alt="" class="w-full h-50 object-cover rounded-box" />
           <h3 class="text-2xl font-bold text-neutral-content m-2">1. Votre cellule</h3>
-          <p class="text-xl text-neutral-content">Introduction aux mécaniques de ramassage et de cachette.</p>  
+          <p class="text-xl text-neutral-content">Introduction aux mécaniques de ramassage et de cachette.</p>
         </div>
         <div id="carte-salle2" class="bg-neutral text-primary-content  rounded-box p-5 shadow-lg shadow-neutral">
           <img src="./src/image/salle2.png" alt="" class="w-full h-50 object-cover rounded-box" />
@@ -87,9 +113,10 @@
       </div>
     </section>
 
-<section id="controles" class="bg-base-300 pt-10 pb-20 ">
+    <section id="controles" class="bg-base-300 pt-10 pb-20 ">
       <div class="max-w-7xl mx-auto text-center">
-        <h2 id="controles-titre" class="text-3xl text-neut font-bold m-10">Contrôles <span class="icon-gamepad-directional"></span></h2>
+        <h2 id="controles-titre" class="text-3xl text-neut font-bold m-10">Contrôles <span
+            class="icon-gamepad-directional"></span></h2>
         <div id="controles-liste" class="flex flex-col items-center gap-6">
           <div>
             <h3 class="text-xl font-bold m-2 pb-5">Déplacements</h3>
