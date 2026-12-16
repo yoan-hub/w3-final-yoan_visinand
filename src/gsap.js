@@ -22,20 +22,20 @@ export function gsapAnimations() {
 
 
     // carte lacement et plateformes (page acceuil)
-gsap.fromTo("#carte-sortie, #carte-plateformes",
-    { y: 50, opacity: 0 },
-    {
-        y: 0,
-        opacity: 1,
-        duration: 0.8,
-        stagger: 0.3,
-        delay: 0.2,
-        scrollTrigger: {
-            trigger: "#lancement",
-            start: "top 80%"
-        },
-    }
-);
+    gsap.fromTo("#carte-sortie, #carte-plateformes",
+        { y: 50, opacity: 0 },
+        {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            stagger: 0.3,
+            delay: 0.2,
+            scrollTrigger: {
+                trigger: "#lancement",
+                start: "top 80%"
+            },
+        }
+    );
 
     // Controles (page jeu)
     gsap.from(".kbd", {

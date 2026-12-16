@@ -8,11 +8,11 @@ import "./barba.js"
 
 //theme
 const interrupteur = document.querySelector("#theme")
- 
+
 if (localStorage.getItem('theme') === 'nord') {
   interrupteur.checked = true
 }
- 
+
 interrupteur.addEventListener("change", () => {
   if (interrupteur.checked) {
     localStorage.setItem('theme', 'nord')
@@ -20,13 +20,13 @@ interrupteur.addEventListener("change", () => {
     localStorage.setItem('theme', 'aqua')
   }
 })
- //musique
+//musique
 const musique = document.querySelector("#musique");
- 
+
 const toggleLecture = document.querySelector("#toggle-musique");
- 
+
 toggleLecture.addEventListener("click", clickPlay);
- 
+
 function clickPlay() {
   if (musique.paused) {
     musique.play();
