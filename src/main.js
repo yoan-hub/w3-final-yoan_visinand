@@ -6,7 +6,7 @@ import "./contact.js"
 import "./barba.js"
 
 
-
+//theme
 const interrupteur = document.querySelector("#theme")
  
 if (localStorage.getItem('theme') === 'nord') {
@@ -20,7 +20,21 @@ interrupteur.addEventListener("change", () => {
     localStorage.setItem('theme', 'aqua')
   }
 })
+ //musique
+const musique = document.querySelector("#musique");
  
+const toggleLecture = document.querySelector("#toggle-musique");
+ 
+toggleLecture.addEventListener("click", clickPlay);
+ 
+function clickPlay() {
+  if (musique.paused) {
+    musique.play();
+    musique.volume = 0.8;
+  } else {
+    musique.pause();
+  }
+}
 
 
 
