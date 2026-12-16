@@ -1,6 +1,8 @@
 import './style.css'
 import '@fontsource-variable/orbitron'
-import './gsap.js'
+import { gsapAnimations } from "./gsap.js";
+
+gsapAnimations();
 import "./contact.js"
 
 
