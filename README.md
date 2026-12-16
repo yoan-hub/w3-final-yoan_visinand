@@ -9,3 +9,5 @@ Pour cet prompt je lui ai fourni un screenshot de ma page acceuil ainsi que mon 
 - Je veux un titre de meme (screenshot de lancement) pour le formulaire et le centré </br>
 Pour cet prompt je lui ai fourni un screenshot de ma page acceuil ainsi que mon fichier contact.html
 - Je n'arrive pas a trouver le prompt puisque c'était une rechercher google, mais gemini ma aussi aider avec kbd
+- Je n'aime pas le look de cette page ca me semble vide
+Pour cet prompt je lui ai fourni un screenshot de ma page jeu, il m'a proposé d'ajouter des couleurs différente dans mes section
