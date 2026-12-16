@@ -6,5 +6,5 @@ L'IA que j'ai utilisé est Gemini Hydrogen4 (medium) </br>
 Pour ce projet je l'ai utilisé quand j'avais des difficultés ou pour éviter les taches répétitives </br>
 - Peut tu m'aider à faire des section pour le concept et l'univers du jeu, le parcours du joueur (les différentes zones du jeu) et les contrôles dans le même style que ma page lancement </br>
 Pour cet prompt je lui ai fourni un screenshot de ma page acceuil ainsi que mon fichier jeu.html
-- je veux un titre de meme (screenshot de lancement) pour le formulaire et le centré
+- je veux un titre de meme (screenshot de lancement) pour le formulaire et le centré </br>
 Pour cet prompt je lui ai fourni un screenshot de ma page acceuil ainsi que mon fichier contact.html
