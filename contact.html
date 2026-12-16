@@ -8,7 +8,7 @@
   <title>Contact</title>
 </head>
 
-<body class="min-h-screen flex flex-col">
+<body data-barba="wrapper" class="min-h-screen flex flex-col">
   <div id="app"></div>
   <script type="module" src="/src/main.js"></script>
   <header>
@@ -22,10 +22,10 @@
             </svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html">Accueil <div class="icon-house"></div>
+            <li><a href="./index.html" data-navlink="acceuil">Accueil <div class="icon-house"></div>
               </a></li>
-            <li><a href="./jeu.html">Le jeu <div class="icon-gamepad-2"></div></a></li>
-            <li><a href="./contact.html" class="bg-primary text-primary-content">Contact <div class="icon-contact">
+            <li><a href="./jeu.html" data-navlink="jeu">Le jeu <div class="icon-gamepad-2"></div></a></li>
+            <li><a href="./contact.html" data-navlink="contact" class="bg-primary text-primary-content">Contact <div class="icon-contact">
                 </div></a></li>
           </ul>
         </div>
@@ -34,13 +34,13 @@
 
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">
+          <li><a href="./index.html" data-navlink="acceuil">
               <div class="icon-house"></div>Accueil
             </a></li>
-          <li><a href="./jeu.html">
+          <li><a href="./jeu.html" data-navlink="jeu">
               <div class="icon-gamepad-2"></div>Le jeu
             </a></li>
-          <li><a href="./contact.html" class="bg-primary text-primary-content">
+          <li><a href="./contact.html" data-navlink="contact" class="bg-primary text-primary-content">
               <div class="icon-contact"></div>Contact
             </a></li>
         </ul>
@@ -69,7 +69,7 @@
       </div>
     </div>
   </header>
-  <main class="grow flex flex-col items-center p-20">
+  <main data-barba="container" data-barba-namespace="contact" class="grow flex flex-col items-center p-10">
     <h2 id="contact-titre" class="text-3xl font-bold text-pri text-center text-primary m-6 p-20">Nous contacter</h2>
 
     <form id="formulaire-contact" class="flex flex-col gap-4 max-w-2xl w-full border border-base-900 p-6">

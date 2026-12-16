@@ -7,10 +7,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jeu</title>
 </head>
-
-<body>
+ <script type="module" src="/src/main.js"></script>
+<body data-barba="wrapper">
   <div id="app"></div>
-  <script type="module" src="/src/main.js"></script>
   <header>
     <div class="navbar text-neutral-content bg-neutral shadow-md shadow-neutral">
       <div class="navbar-start">
@@ -22,11 +21,11 @@
             </svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a href="./index.html">Accueil <div class="icon-house"></div>
+            <li><a href="./index.html" data-navlink="acceuil">Accueil <div class="icon-house"></div>
               </a></li>
-            <li><a href="./jeu.html" class="bg-primary text-primary-content">Le jeu <div class="icon-gamepad-2"></div>
+            <li><a href="./jeu.html" data-navlink="jeu" class="bg-primary text-primary-content">Le jeu <div class="icon-gamepad-2"></div>
                 </a></li>
-            <li><a href="./contact.html">Contact <div class="icon-contact"></div></a></li>
+            <li><a href="./contact.html" data-navlink="contact">Contact <div class="icon-contact"></div></a></li>
           </ul>
         </div>
         <img class="w-40" src="./src/image/logo-cobaye31.svg" alt="">
@@ -34,13 +33,13 @@
 
       <div class="navbar-center hidden lg:flex">
         <ul class="menu menu-horizontal px-1">
-          <li><a href="./index.html">
+          <li><a href="./index.html" data-navlink="acceuil">
               <div class="icon-house"></div>Accueil
             </a></li>
-          <li><a href="./jeu.html" class="bg-primary text-primary-content">
+          <li><a href="./jeu.html" data-navlink="jeu" class="bg-primary text-primary-content">
               <div class="icon-gamepad-2"></div>Le jeu
             </a></li>
-          <li><a href="./contact.html">
+          <li><a href="./contact.html" data-navlink="contact">
               <div class="icon-contact"></div>Contact
             </a></li>
         </ul>
@@ -69,7 +68,8 @@
       </div>
     </div>
   </header>
-  <main class="text-center">
+
+  <main data-barba="container" data-barba-namespace="jeu" class="text-center">
 
 
     <section id="concept" class="bg-base-300 p-20">

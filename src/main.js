@@ -3,6 +3,7 @@ import '@fontsource-variable/orbitron'
 import { gsapAnimations } from "./gsap.js";
 gsapAnimations();
 import "./contact.js"
+import "./barba.js"
 
 
 
