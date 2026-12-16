@@ -11,3 +11,6 @@ Pour cet prompt je lui ai fourni un screenshot de ma page acceuil ainsi que mon 
 - Je n'arrive pas a trouver le prompt puisque c'était une rechercher google, mais gemini ma aussi aider avec kbd
 - Je n'aime pas le look de cette page ca me semble vide </br>
 Pour cet prompt je lui ai fourni un screenshot de ma page jeu, il m'a proposé d'ajouter des couleurs différente dans mes section
+- J'essaie d'utiliser barba mais meme si les transitions marchent entre les pages, mon truc qui montre quelle page est active n'apparait pas et mes animations gsap ne marchent pas, je dois peser deux fois sur mes liens pour qu'il jouent  </br>
+Pour cet prompt je lui ai fourni mon document jeu.htm, gsap.js, barba.js et main.js
+  
