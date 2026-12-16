@@ -3,3 +3,5 @@
 
 ### USAGE DE L'IA
 L'IA que j'ai utilisé est Gemini Hydrogen4 (medium) 
+- Peut tu m'aider à faire des section pour le concept et l'univers du jeu, le parcours du joueur (les différentes zones du jeu) et les contrôles dans le même style que ma page lancement
+Pour cet prompt je lui ai fourni un screenshot de ma page acceuil ainsi que mon fichier jeu.html
