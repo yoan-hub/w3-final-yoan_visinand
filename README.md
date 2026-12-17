@@ -1,6 +1,8 @@
 # COBAYE 31
-
-
+### LIENS
+site web: https://yoan-hub.github.io/cobaye-31-web/index.html </br>
+jeu: https://yoxxerx.itch.io/cobaye-31 </br>
+</br>
 ### USAGE DE L'IA
 L'IA que j'ai utilisé est Gemini Hydrogen4 (medium) </br>
 Pour ce projet je l'ai utilisé quand j'avais des difficultés ou pour éviter les taches répétitives </br>
